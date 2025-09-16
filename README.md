@@ -15,4 +15,4 @@ Proyecto de practica, echo en Python, para gestionar estudiantes y sus notas, co
 
 #Uso:
 
-Ejecutar 'main.py' desde la carpeta 'data'
+Ejecutar 'main.py' desde la carpeta 'src'
