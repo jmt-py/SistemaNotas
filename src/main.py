@@ -1,7 +1,6 @@
 
 import models
-from ProyectosGithub.SistemaNotas.src.utils import CampoVacio, cadena_no_vacia, entero_no_vacio, MayorQueCero, \
-    decimal_no_vacio
+from utils import CampoVacio, cadena_no_vacia, entero_no_vacio, MayorQueCero, decimal_no_vacio
 
 
 def main():
